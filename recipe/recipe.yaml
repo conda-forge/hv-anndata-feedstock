@@ -28,7 +28,7 @@ requirements:
     - python >=${{ python_min }}
     - anndata >=0.13
     - fast-array-utils
-    - holoviews >=1.23
+    - holoviews >=1.23.2
     - numpy
     - pandas
 
